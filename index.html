@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF--8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nivelate USAC - Lenguaje</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              primary: '#0052CC', // USAC Blue
+              secondary: '#FFD100', // Bright Yellow
+              accent: '#00A3E0', // Light Blue
+              neutral: {
+                50: '#F7F9FC',
+                100: '#EDF1F7',
+                200: '#DDE4EE',
+                300: '#BFCEDA',
+                400: '#9FB3C8',
+                500: '#829AB1',
+                600: '#627D98',
+                700: '#486581',
+                800: '#334E68',
+                900: '#243B53',
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <!-- Stripe.js script -->
+    <script src="https://js.stripe.com/v3/"></script>
+    <!-- IMPORTANT: Add your credentials in env.js -->
+    <script src="./env.js"></script>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.1.1/",
+        "react": "https://esm.sh/react@^19.1.1",
+        "@google/genai": "https://esm.sh/@google/genai@^1.12.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+        "react-router-dom": "https://esm.sh/react-router-dom@^7.7.1",
+        "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.45.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-neutral-50 antialiased">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

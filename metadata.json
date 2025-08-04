@@ -1,0 +1,6 @@
+{
+  "name": "Nivelate USAC - Lenguaje",
+  "description": "Una plataforma de aprendizaje interactiva para preparar el examen de admisión de lenguaje de la Universidad de San Carlos. Utiliza la guía temática oficial y la enriquece con actividades, quizzes generados por IA y seguimiento de progreso para una experiencia de estudio moderna y efectiva.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}

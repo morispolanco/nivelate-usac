@@ -1,0 +1,9 @@
+{
+  "name": "nivelate-usac-lenguaje",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Una plataforma de aprendizaje interactiva para preparar el examen de admisión de lenguaje de la Universidad de San Carlos.",
+  "scripts": {
+    "build": "node scripts/create-env.js"
+  }
+}
